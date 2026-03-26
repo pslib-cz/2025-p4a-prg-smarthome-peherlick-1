@@ -28,6 +28,7 @@ Systém kombinuje data z chytrých hodinek (WearOS) a vlastního hardwaru založ
 
 ### Řídicí a komunikační prvky
 
+* Raspberry Pi 4 - 1x
 * ESP32 vývojová deska – 2×
 * Chytré hodinky s WearOS (konkrétní model bude upřesněn)
 
