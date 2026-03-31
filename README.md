@@ -61,6 +61,7 @@ Systém kombinuje data z chytrých hodinek (WearOS) a vlastního hardwaru založ
 * Nepájivé pole (breadboard) – 2×
 * Dupont kabely (samec-samec, samec-samice, samice-samice) – svazky
 * WAGO svorky 221 (3pin, 5pin) – dle potřeby
+* Adaptér DC konektor 5.5/2.1mm na svorkovnici, female - 1x
 
 ### Mechanická část
 
